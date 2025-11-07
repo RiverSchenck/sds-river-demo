@@ -9,56 +9,53 @@ import {
   TextListItem,
 } from "primitives";
 
-const meta: Meta<typeof HTMLIFrameElement> = {
-  title: "SDS/Hello",
+const meta: Meta = {
+  title: "SDS/Welcome",
   parameters: { layout: "centered" },
 };
 export default meta;
 
-export const StoryHello: StoryObj<{}> = {
-  name: "Hello",
+export const Welcome: StoryObj = {
+  name: "Welcome",
   render: () => (
     <Section>
       <Flex container type="third" alignPrimary="center">
         <FlexItem size="major">
-          <Flex direction="column" gap="300">
+          <Flex direction="column" gap="400">
             <Logo />
-            <TextHeading>Figma Simple Design System</TextHeading>
+            <TextHeading>Design Meets Code</TextHeading>
             <Text>
-              Simple Design System (SDS) is a base design system that shows how
-              Figma’s Variables, Styles, Components, and Code Connect can be
-              used alongside a React and CSS codebase to form a complete picture
-              of a responsive web design system.
+              Hi, I’m <strong>River Schenck</strong> — Senior Sales Engineer at Frontify.
+              In this demo, I’ll walk through how <strong>Figma Code Connect</strong> closes
+              the gap between design and development, using the <strong>Simple Design System (SDS)</strong> as our base.
             </Text>
-
             <Text>
-              SDS is not just another design system. There are still many gaps
-              between design and development, and SDS provides some best
-              practices for how to bridge them. SDS attempts to remain honest
-              about its implications in code, while also offering
-              customizability in design beyond a simple theming layer that is
-              typical of many code-first component libraries.
-            </Text>
-
-            <Text>
-              Whether you’re looking to use SDS to start a new project, or are
-              looking for examples of some common design systems best practices,
-              you'll find tools inside this codebase and Figma file to steer you
-              in the right direction.
+              We’ll explore how Figma Variables, Components, and Styles sync directly to React code,
+              showing a live connection between your design tokens and real, responsive components.
             </Text>
 
             <TextLinkList density="tight">
               <TextListItem>
                 <TextLink href="https://github.com/figma/sds">
-                  GitHub SDS Repo
+                  → View the SDS GitHub Repo
                 </TextLink>
               </TextListItem>
               <TextListItem>
                 <TextLink href="https://www.figma.com/community/file/1380235722331273046">
-                  Figma Community File
+                  → Open the Figma SDS File
+                </TextLink>
+              </TextListItem>
+              <TextListItem>
+                <TextLink href="#">
+                  → Jump to the Connected Components
                 </TextLink>
               </TextListItem>
             </TextLinkList>
+
+            <Text>
+              Let’s see how Code Connect turns a Figma design into production-ready code —
+              live, maintainable, and in sync.
+            </Text>
           </Flex>
         </FlexItem>
       </Flex>
